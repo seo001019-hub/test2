@@ -1,0 +1,173 @@
+.item-tint {
+    position: absolute;
+    width: 300px;
+    height: auto;
+    top: 0px;
+    left: 0px;
+}
+
+.item-accessory {
+    position: absolute;
+    width: 300px;
+    height: auto;
+    top: 150px;
+    left: 0px;
+}
+
+.item-book {
+    position: absolute;
+    width: 300px;
+    height: auto;
+    top: 450px;
+    left: 0px;
+}
+
+.item-calender {
+    position: absolute;
+    width: 250px;
+    height: auto;
+    top: 0px;
+    left: 350px;
+}
+
+.item-pouch {
+    position: absolute;
+    width: 500px;
+    height: auto;
+    top: 0px;
+    left: 650px;
+}
+
+.item-poster {
+    position: absolute;
+    width: 500px;
+    height: auto;
+    top: 0px;
+    left: 1180px;
+}
+
+.item-laptop {
+    position: absolute;
+    width: 750px;
+    height: auto;
+    top: 350px;
+    left: 350px;
+}
+
+.item-pen {
+    position: absolute;
+    width: 400px;
+    height: auto;
+    top: 400px;
+    left: 1000px;
+}
+
+.item-wallet {
+    position: absolute;
+    width: 350px;
+    height: auto;
+    top: 400px;
+    left: 1260px;
+}
+
+.item-coaster {
+    position: absolute;
+    width: 250px;
+    height: auto;
+    top: 650px;
+    left: 1350px;
+}
+
+.poster_memory1 {
+    position: absolute;
+    width: 850px;
+    height: auto;
+    top: 0px;
+    left: 0px;
+    z-index: 1;
+}
+
+.poster_memory2 {
+    position: absolute;
+    width: 910px;
+    height: auto;
+    top: 0px;
+    left: 800px;
+    z-index: 1;
+}
+.posterpage {
+    position: absolute;
+    width: 700px;
+    height: auto;
+    top: 250px;
+    left: 500px;
+    z-index: 10;
+}
+
+.coaster_memory {
+    position: absolute;
+    width: 1700px;
+    height: auto;
+    top: 0px;
+    left: 0px;
+    z-index: 1;
+}
+.coasterpage {
+    position: absolute;
+    width: 600px;
+    height: auto;
+    top: 150px;
+    left: 550px;
+    z-index: 10;
+}
+
+.book_memory {
+    position: absolute;
+    width: 1700px;
+    height: auto;
+    top: 0px;
+    left: 0px;
+    z-index: 1;
+}
+.bookpage {
+    position: absolute;
+    width: 450px;
+    height: auto;
+    top: 100px;
+    left: 600px;
+    z-index: 10;
+}
+
+.calender_memory {
+    position: absolute;
+    width: 1700px;
+    height: auto;
+    top: 0px;
+    left: 0px;
+    z-index: 1;
+}
+.calenderpage {
+    position: absolute;
+    width: 400px;
+    height: auto;
+    top: 200px;
+    left: 620px;
+    z-index: 10;
+}
+
+.pouch_memory {
+    position: absolute;
+    width: 1700px;
+    height: auto;
+    top: 0px;
+    left: 0px;
+    z-index: 1;
+}
+.pouchpage {
+    position: absolute;
+    width: 900px;
+    height: auto;
+    top: 180px;
+    left:400px;
+    z-index: 10;
+}
