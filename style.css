@@ -1,173 +1,190 @@
 .item-tint {
     position: absolute;
-    width: 300px;
+    width: max(140px, 17.6vw);
     height: auto;
-    top: 0px;
-    left: 0px;
+    top: 0vw;
+    left: 1vw;
 }
 
 .item-accessory {
     position: absolute;
-    width: 300px;
+    width: max(140px, 17.6vw);
     height: auto;
-    top: 150px;
-    left: 0px;
+    top: 8.8vw;
+    left: 0vw;
 }
 
 .item-book {
     position: absolute;
-    width: 300px;
+    width: max(140px, 17.6vw);
     height: auto;
-    top: 450px;
-    left: 0px;
+    top: 25vw;
+    left: 1vw;
 }
 
 .item-calender {
     position: absolute;
-    width: 250px;
+    width: max(120px, 14.7vw);
     height: auto;
-    top: 0px;
-    left: 350px;
+    top: 1vw;
+    left: 20.6vw;
 }
 
 .item-pouch {
     position: absolute;
-    width: 500px;
+    width: max(220px, 29.4vw);
     height: auto;
-    top: 0px;
-    left: 650px;
+    top: 0vw;
+    left: 38.2vw;
 }
 
 .item-poster {
     position: absolute;
-    width: 500px;
+    width: max(220px, 29.4vw);
     height: auto;
-    top: 0px;
-    left: 1180px;
+    top: 1vw;
+    left: 69.4vw;
 }
 
 .item-laptop {
     position: absolute;
-    width: 750px;
+    width: max(320px, 44.1vw);
     height: auto;
-    top: 350px;
-    left: 350px;
+    top: 20.6vw;
+    left: 20.6vw;
 }
 
 .item-pen {
     position: absolute;
-    width: 400px;
+    width: max(180px, 17.6vw);
     height: auto;
-    top: 400px;
-    left: 1000px;
+    top: 27vw;
+   left: 62vw;
 }
 
 .item-wallet {
     position: absolute;
-    width: 350px;
+    width: max(160px, 17.6vw);
     height: auto;
-    top: 400px;
-    left: 1260px;
+    top: 24vw;
+    left: 76vw;
 }
 
 .item-coaster {
     position: absolute;
-    width: 250px;
+    width: max(120px, 17.6vw);
     height: auto;
-    top: 650px;
-    left: 1350px;
+    top: 36.5vw;
+    left: 76.5vw;
 }
 
 .poster_memory1 {
     position: absolute;
-    width: 850px;
+    width: 50vw;
     height: auto;
-    top: 0px;
-    left: 0px;
+    top: 0vw;
+    left: 0vw;
     z-index: 1;
 }
 
 .poster_memory2 {
     position: absolute;
-    width: 910px;
+    width: 53.5vw;
     height: auto;
-    top: 0px;
-    left: 800px;
+    top: 0vw;
+    left: 47.1vw;
     z-index: 1;
 }
 .posterpage {
     position: absolute;
-    width: 700px;
+    width: max(280px, 41.2vw);
     height: auto;
-    top: 250px;
-    left: 500px;
+    top: 14.7vw;
+    left: 29.4vw;
     z-index: 10;
 }
 
 .coaster_memory {
     position: absolute;
-    width: 1700px;
+    width: 100vw;
     height: auto;
-    top: 0px;
-    left: 0px;
+    top: 0vw;
+    left: 0vw;
     z-index: 1;
 }
 .coasterpage {
     position: absolute;
-    width: 600px;
+    width: max(240px, 35.3vw);
     height: auto;
-    top: 150px;
-    left: 550px;
+    top: 8.8vw;
+    left: 32.4vw;
     z-index: 10;
 }
 
 .book_memory {
     position: absolute;
-    width: 1700px;
+    width: 100vw;
     height: auto;
-    top: 0px;
-    left: 0px;
+    top: 0vw;
+    left: 0vw;
     z-index: 1;
 }
 .bookpage {
     position: absolute;
-    width: 450px;
+    width: max(200px, 26.5vw);
     height: auto;
-    top: 100px;
-    left: 600px;
+    top: 5.9vw;
+    left: 35.3vw;
     z-index: 10;
 }
 
 .calender_memory {
     position: absolute;
-    width: 1700px;
+    width: 100vw;
     height: auto;
-    top: 0px;
-    left: 0px;
+    top: 0vw;
+    left: 0vw;
     z-index: 1;
 }
 .calenderpage {
     position: absolute;
-    width: 400px;
+    width: max(180px, 23.5vw);
     height: auto;
-    top: 200px;
-    left: 620px;
+    top: 11.8vw;
+    left: 36.5vw;
     z-index: 10;
 }
 
 .pouch_memory {
     position: absolute;
-    width: 1700px;
+    width: 100vw;
     height: auto;
-    top: 0px;
-    left: 0px;
+    top: 0vw;
+    left: 0vw;
     z-index: 1;
 }
 .pouchpage {
     position: absolute;
-    width: 900px;
+    width: max(320px, 52.9vw);
     height: auto;
-    top: 180px;
-    left:400px;
+    top: 10.6vw;
+    left: 23.5vw;
+    z-index: 10;
+}
+
+.laptop_memory {
+    position: absolute;
+    width: 100vw;
+    height: auto;
+    top: 0vw;
+    left: 0vw;
+    z-index: 1;
+}
+.laptoppage {
+    position: absolute;
+    width: max(320px, 52.9vw);
+    height: auto;
+    top: 5vw;
+    left: 23.5vw;
     z-index: 10;
 }
